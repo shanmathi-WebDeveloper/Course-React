@@ -1,0 +1,17 @@
+.card {
+  background-color:rgb(205, 241, 119);
+  max-width: 200px;
+  border-radius: 2px;
+  border: 1px solid #0e0606;
+  font-family: Arial, sans-serif;
+  margin: 10px;
+  padding: 2px;
+  text-align: center;
+  display: inline-block;
+}
+
+.card img{
+  width: 200px;
+
+  
+} 

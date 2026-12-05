@@ -1,0 +1,33 @@
+{
+    "courses" : [
+        {
+            "id": 1,
+            "name": "HTML",
+            "price": 100,  
+            "image": "https://localhost:3000/assets/hero.png",
+            "ratings": "4.5"
+             
+        },
+        {
+            "id": 2,
+            "name": "CSS",
+            "price": 150,  
+            "image": "https://localhost:3000/assets/vite.svg",
+            "ratings": "4.7"
+        },
+        {
+            "id": 3,
+            "name": "JS", 
+            "price": 200,
+            "image": "https://localhost:3000/assets/vite.svg",
+            "ratings": "4.9"
+        },
+        {
+            "id": 4,
+            "name": "React",
+            "price": 250,  
+            "image": "https://localhost:3000/assets/react.svg" ,
+            "ratings": "4.9"
+        }
+    ]
+}
